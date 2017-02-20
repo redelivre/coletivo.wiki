@@ -10,7 +10,7 @@ O tema coletivo é um tema WordPress muito flexível focado em uma primeira pág
 
 Criamos um Tema para ser usado por muita gente de uma forma muito fácil. Que usa todo o potencial do WordPress, ajudando a deixar o seu uso e sua compreensão mais claros. Queríamos criar um tema sem uma versão paga, somente com uma versão, a livre.
 
-## Pensando em Quem?
+## Pensando em quem?
 
 Em alguém sem conhecimento em desenvolvimento de Temas WordPress ou de sites, e que consiga colocar um site profissional no ar sozinho em algumas horas de trabalho.
 
