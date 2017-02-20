@@ -18,6 +18,6 @@ Para que um designer com um pouco de conhecimento de CSS possa fazer coisas muit
 
 ## Quais os próximos passos?
 
-O projeto agora precisa começar a ser usado e testado em maior escala. Vamos tentar colocar como um tema disponível da RedeLivre.org.
+O projeto agora precisa começar a ser usado e testado em maior escala. Vamos tentar colocar como um tema disponível da http://redelivre.org. Por hora estamos testando em http://coletivowp.com.br, lá você pode baixar o tema ou criar um sub domínio na hora para testá-lo.
 
 As issues estão sendo criadas e conversadas aqui: https://github.com/brasadesign/tema-coletivo/issues e discussões maiores serão feitas em nosso ambiente de colaboração: http://coop2.coletivowp.com.br/
