@@ -2,7 +2,7 @@
 
 ![](http://demo.coletivowp.com.br/wp-content/uploads/sites/5/2016/11/logo-coletivo-home-v2.png)
 
-O Tema Coletivo é um tema WordPress muito flexível focado em uma primeira página vertical com design minimalista e uma fácil customização, bem adequado para negócios, portfólio, agências digitais, artistas e movimentos sociais conseguirem publicar um site profissional muito rapidamente.
+O Coletivo é um tema WordPress muito flexível focado em uma primeira página vertical com design minimalista e uma fácil customização, bem adequado para negócios, portfólio, agências digitais, artistas e movimentos sociais conseguirem publicar um site profissional muito rapidamente.
 
 É um tema Pai que segue os padrões Web Standards, não usa plugins anexados ou embutidos e que incentiva o uso de tudo o que é nativo no WordPress. É compatível com as ultimas versões do  WooCommerce e do WP.
 
