@@ -12,12 +12,12 @@ Criamos um tema para ser usado por muita gente de uma forma muito fácil. Que us
 
 ## Pensando em quem?
 
-Em alguém sem conhecimento em desenvolvimento de temas WordPress ou de sites, e que consiga colocar um site profissional no ar sozinho em algumas horas de trabalho.
+Em alguém sem conhecimento em desenvolvimento de temas WordPress ou de sites, e que consiga colocar um site profissional no ar sozinho com algumas horas de trabalho.
 
 Para que um designer com um pouco de conhecimento de CSS possa fazer coisas muito legais! Com um código simmples e flexível, para a comunidade de desenvolvedores também se interessar a participar de sua construção e melhoria.
 
 ## Quais os próximos passos?
 
-O projeto agora precisa começar a ser usado e testado em maior escala. Vamos tentar colocar como um tema disponível da http://redelivre.org. Por hora estamos testando em http://coletivowp.com.br, lá você pode baixar o tema ou criar um sub domínio na hora para testá-lo.
+O projeto agora precisa começar a ser usado e testado em maior escala. Está como um tema disponível na http://redelivre.org que atende mais de 300 projetos espalhados por toda a América latina. Também estamos testando em http://coletivowp.com.br, lá você pode baixar o tema e/ou criar um sub domínio na hora para testá-lo se registrando: http://coletivowp.com.br/wp-signup.php
 
-As issues estão sendo criadas e conversadas aqui: https://github.com/brasadesign/tema-coletivo/issues e discussões maiores sendo feitas em nosso ambiente de colaboração: http://coop2.coletivowp.com.br/
+As issues estão sendo criadas e conversadas aqui: https://github.com/brasadesign/tema-coletivo/issues e discussões maiores sendo feitas em nosso ambiente de colaboração: http://coop2.coletivowp.com.br/. Quem sabe em breve também haverão papos na thread #opensource do Slack da Comunidade Brasileira de WordPress :) https://wpbrasil.slack.com/
