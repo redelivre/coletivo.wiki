@@ -20,4 +20,7 @@ Para que um designer com um pouco de conhecimento de CSS possa fazer coisas muit
 
 O projeto agora precisa começar a ser usado e testado em maior escala. Está como um tema disponível na http://redelivre.org.br que atende mais de 300 projetos espalhados por toda a América latina. Também estamos testando em http://coletivowp.com.br, lá você pode saber mais, ver o Demo, baixar e/ou criar um sub domínio na hora para testá-lo se registrando: http://coletivowp.com.br/wp-signup.php
 
-As issues estão sendo criadas e conversadas aqui: https://github.com/brasadesign/tema-coletivo/issues e discussões maiores sendo feitas em nosso ambiente de colaboração: http://coop2.coletivowp.com.br/.
+
+## Quer participar?
+
+As issues estão sendo criadas e conversadas aqui: https://github.com/brasadesign/tema-coletivo/issues. Discussões diárias são feitas em um chat do telegram ( https://t.me/joinchat/A7CGMwEtMRZAD0ha3fhajQ ) e papos maiores estão sendo feitas em nosso ambiente de colaboração: http://coop2.coletivowp.com.br/. 
