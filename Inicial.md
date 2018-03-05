@@ -12,9 +12,9 @@ Criamos um tema para ser usado por muita gente de uma forma muito fácil. Que us
 
 ## Pensando em quem?
 
-Em alguém sem conhecimento em desenvolvimento de temas WordPress ou de sites, e que consiga colocar um site profissional no ar sozinho com algumas horas de trabalho.
+Em alguém sem conhecimento em desenvolvimento de temas WordPress ou de sites, e que consiga colocar um site profissional no ar sozinho com algumas horas de trabalho. Mantendo uma coerência com a linha de aprendizado do uso da plataforma WordPress.
 
-Para que um designer com um pouco de conhecimento de CSS possa fazer coisas muito legais! Com um código simmples e flexível, para a comunidade de desenvolvedores também se interessar a participar de sua construção e melhoria.
+Para que um designer com um pouco de conhecimento de CSS possa fazer coisas muito legais! Com um código simples e flexível, para a comunidade de desenvolvedores também se interessar a participar de sua construção e melhoria.
 
 ## Quais os próximos passos?
 
