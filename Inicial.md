@@ -23,4 +23,4 @@ O projeto agora precisa começar a ser usado e testado em maior escala. Está co
 
 ## Quer participar?
 
-As issues estão sendo criadas e conversadas aqui: https://github.com/brasadesign/tema-coletivo/issues. Discussões diárias são feitas em um chat do telegram ( https://t.me/joinchat/A7CGMwEtMRZAD0ha3fhajQ ) e papos maiores estão sendo feitos aqui: http://coop2.coletivowp.com.br/. 
+As issues estão sendo criadas e conversadas aqui: https://github.com/brasadesign/tema-coletivo/issues. Discussões diárias são feitas em um chat do telegram ( https://t.me/joinchat/A7CGMwEtMRZAD0ha3fhajQ ) e papos maiores podem um dia serem feitos aqui :) http://coop2.coletivowp.com.br/. 
